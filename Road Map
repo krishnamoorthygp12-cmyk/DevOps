@@ -1,0 +1,53 @@
+𝗦𝘁𝗲𝗽 𝟭: 𝗟𝗶𝗻𝘂𝘅 & 𝗡𝗲𝘁𝘄𝗼𝗿𝗸𝗶𝗻𝗴
+• Linux Commands & Troubleshooting
+• Process Management
+• Shell Scripting
+• DNS, HTTP/HTTPS
+• TCP/IP & Load Balancing
+• Nginx & Reverse Proxy
+
+𝗦𝘁𝗲𝗽 𝟮: 𝗚𝗶𝘁 & 𝗖𝗜/𝗖𝗗
+• Git Fundamentals
+• Branching Strategies
+• Merge Conflicts
+• Jenkins
+• GitHub Actions / GitLab CI
+• CI/CD Pipeline Design
+• Deployment Strategies (Rolling, Blue-Green, Canary)
+
+𝗦𝘁𝗲𝗽 𝟯: 𝗗𝗼𝗰𝗸𝗲𝗿 & 𝗞𝘂𝗯𝗲𝗿𝗻𝗲𝘁𝗲𝘀
+• Docker Images & Containers
+• Docker Networking & Volumes
+• Kubernetes Architecture
+• Pods, Services & Deployments
+• ConfigMaps & Secrets
+• Ingress & Service Discovery
+• Troubleshooting Kubernetes
+
+𝗦𝘁𝗲𝗽 𝟰: 𝗖𝗹𝗼𝘂𝗱 & 𝗜𝗻𝗳𝗿𝗮𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗲
+• AWS / Azure / GCP Fundamentals
+• IAM
+• VPC, Subnets & Security Groups
+• Load Balancers
+• Auto Scaling
+• Disaster Recovery
+• High Availability
+
+𝗦𝘁𝗲𝗽 𝟱: 𝗧𝗲𝗿𝗿𝗮𝗳𝗼𝗿𝗺 & 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻
+• Infrastructure as Code (IaC)
+• Terraform State Management
+• Remote Backends
+• Modules & Reusability
+• Terraform Drift
+• Ansible Basics
+• Infrastructure Automation
+
+𝗦𝘁𝗲𝗽 𝟲: 𝗠𝗼𝗻𝗶𝘁𝗼𝗿𝗶𝗻𝗴, 𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆 & 𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻
+• Prometheus & Grafana
+• ELK / Loki
+• Alerting & Incident Response
+• RCA (Root Cause Analysis)
+• Secrets Management
+• Container Security
+• SLO, SLA & Error Budgets
+• Real Production Troubleshooting
